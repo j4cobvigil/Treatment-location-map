@@ -1,4 +1,4 @@
-﻿window.WELL_SITES = [
+window.WELL_SITES = [
     {
         "id":  "current-001-clear-water-burris-1-swd",
         "name":  "Clear Water: Burris #1 SWD",
@@ -2947,6 +2947,116 @@
         "county":  "Deep Blue",
         "lat":  32.404544,
         "lng":  -101.838888,
+        "notes":  ""
+    },
+    {
+        "id":  "current-296-longfellow-aid-north-pit",
+        "name":  "Longfellow: Aid North Pit",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "Longfellow",
+        "lat":  32.8267223,
+        "lng":  -104.136367,
+        "notes":  ""
+    },
+    {
+        "id":  "current-297-pbwms-screaming-eagle-booster",
+        "name":  "PBWMS: Screaming Eagle Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.498965,
+        "lng":  -104.188751,
+        "notes":  ""
+    },
+    {
+        "id":  "current-298-pbwms-chile-verde-booster",
+        "name":  "PBWMS: Chile Verde Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.492404,
+        "lng":  -104.178989,
+        "notes":  ""
+    },
+    {
+        "id":  "current-299-pbwns-esperanza",
+        "name":  "PBWNS: Esperanza",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWNS",
+        "lat":  32.492236,
+        "lng":  -104.153548,
+        "notes":  ""
+    },
+    {
+        "id":  "current-300-pbwms-cholula-booster",
+        "name":  "PBWMS: Cholula Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.496839,
+        "lng":  -104.136079,
+        "notes":  ""
+    },
+    {
+        "id":  "current-301-pbwms-justice-booster",
+        "name":  "PBWMS: Justice Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.519335,
+        "lng":  -104.132299,
+        "notes":  ""
+    },
+    {
+        "id":  "current-302-pbwms-freedom-booster",
+        "name":  "PBWMS: Freedom Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.539408,
+        "lng":  -104.124611,
+        "notes":  ""
+    },
+    {
+        "id":  "current-303-pbwms-bobby-watts-booster",
+        "name":  "PBWMS: Bobby Watts Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.555624,
+        "lng":  -104.122984,
+        "notes":  ""
+    },
+    {
+        "id":  "current-304-pwms-magnum-booster",
+        "name":  "PWMS: Magnum Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PWMS",
+        "lat":  32.56493,
+        "lng":  -104.122963,
+        "notes":  ""
+    },
+    {
+        "id":  "current-305-pbwms-shotgun-booster",
+        "name":  "PBWMS: Shotgun Booster",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "PBWMS",
+        "lat":  32.624772,
+        "lng":  -104.123498,
+        "notes":  ""
+    },
+    {
+        "id":  "current-306-moc-juno-26-25-battery-1",
+        "name":  "MOC: Juno 26/25 Battery#1",
+        "type":  "Treatment Location",
+        "status":  "Current",
+        "county":  "MOC",
+        "lat":  32.538988,
+        "lng":  -104.258768,
         "notes":  ""
     }
 ];
